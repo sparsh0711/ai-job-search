@@ -30,6 +30,8 @@ If the candidate's permit also constrains *hours* or *start date* (a student vis
 
 A role that fails this gate is not scored and not drafted. Everything below applies only to roles that pass it.
 
+**This candidate:** an Indian citizen with no current UK or EU work permit. Roles in India pass this gate. Every UK or EU role needs employer visa sponsorship, so "we sponsor" / "visa sponsorship available" is a PASS and silence is *unverified*. Useful public checks before drafting a silent posting: the UK Home Office "Register of licensed sponsors: workers" (an employer must be on it to sponsor a Skilled Worker visa), and the Dutch IND public register of recognised sponsors for the Netherlands. `arbeitnow-search --visa` returns only ads Arbeitnow lists as offering sponsorship. A remote contract worked from India needs no sponsorship: note that and pass.
+
 ## Language Gate — run before scoring
 
 This gate checks a posting's language requirements against what the candidate actually speaks. It is not one of the five Scoring Dimensions below - it runs before them, structured the same way as the Eligibility Gate above: read the posting, classify against profile data, and treat a hard mismatch as FAIL before scoring. Its verdict is tracked downstream: `/rank` records the result as `language_gate` (PASS/FAIL/FLAG) with a supporting `language_note`, persists both into `seen_jobs.json`, and treats a FAIL as a shortlist veto; `/scrape` surfaces the flag in its results table and carries a language-override rule for postings whose ad language differs from the role's working language. `/apply`'s language detection (Step 1, which extracts a posting's required language generically) feeds this same check.
@@ -60,9 +62,9 @@ How well do the required/preferred skills align with the candidate's capabilitie
 | 40-59 | Partial match, significant upskilling needed |
 | 0-39 | Fundamental mismatch |
 
-**Strong match areas:** [YOUR_PRIMARY_SKILLS]
-**Moderate match areas:** [YOUR_SECONDARY_SKILLS]
-**Weak match areas:** [SKILLS_YOU_LACK]
+**Strong match areas:** security event investigation and Windows EVTX/Sysmon log analysis, evidence collection and investigation timelines, detection engineering (Sigma rules, event correlation, MITRE ATT&CK, IOC matching), AI agent evaluation and AI red-team task design (Dockerized environments, reference solutions, verifiers, trajectory review), Linux privilege escalation and offensive labs, Python / Bash / PowerShell scripting, mapping frameworks to controls (NIST CSF 2.0, CyBOK, STRIDE), incident and assessment report writing
+**Moderate match areas:** binary exploitation and cryptanalysis (contract-level), SIEM work in Microsoft Sentinel / KQL (lab-level), web application security (OWASP Top 10, WAF traffic analysis), ISO 27001 readiness and audit-support documentation, risk assessment and gap analysis, data analysis (SQL, Excel, Power BI working knowledge), cloud and AI security (SC-500 in progress), C, Docker
+**Weak match areas:** *[Inferred from the CVs - correct if wrong]* production cloud security (Azure / AWS / GCP), enterprise SOC shift work at scale, EDR / SOAR platform administration, malware reverse engineering beyond fundamentals, professional penetration-testing certifications (OSCP, CREST), digital forensics suites (EnCase, FTK, Autopsy), full-time employment history
 
 ### 2. Experience Match (0-100)
 Does work history align with what they're looking for? Match on the function and nature of the work performed, not the literal job title - a "Data Consultant" and a "Data Scientist" role can be functionally identical.
@@ -74,9 +76,9 @@ Does work history align with what they're looking for? Match on the function and
 | 40-59 | Adjacent experience, would need to make the case |
 | 0-39 | Unrelated experience |
 
-**Strong:** [YOUR_DIRECT_EXPERIENCE_DOMAINS]
-**Moderate:** [YOUR_ADJACENT_EXPERIENCE]
-**Entry-level:** [ROLES_WITH_LIMITED_EXPERIENCE]
+**Strong:** AI security evaluation and red-team task authoring (Handshake AI contract, Jun - Sep 2026)
+**Moderate:** cyber incident investigation and detection engineering (SentinelOps, labs, MSc coursework: project-based, not employment); cyber risk and controls (MSc dissertation)
+**Entry-level:** SOC analyst, forensic / incident-response associate, detection engineer, GRC / cyber risk analyst roles. The candidate is an early-career MSc graduate: score graduate, associate and junior roles as the natural fit, and flag roles asking for 3+ years of full-time experience as a stretch.
 
 ### 3. Behavioral/Culture Fit (0-100)
 Does the role and company culture match the behavioral profile?
@@ -91,9 +93,11 @@ Does the role and company culture match the behavioral profile?
 **Red flags to research:** Department disorganization, work dominated by maintenance over development, poor chemistry with leadership, culture mismatches. Check reviews, media coverage, LinkedIn connections, and network contacts for insider perspective.
 
 ### 4. Location & Logistics (Pass/Fail + Notes)
-- Within commute range: PASS
-- Remote with occasional office: PASS
-- Requires relocation: FAIL (deal-breaker)
+The candidate is based in India and is **open to relocating** within India and to the UK or Europe. Relocation is not a deal-breaker for this candidate.
+- Anywhere in India (on-site, hybrid or remote): PASS
+- UK or Europe, including relocation: PASS on location. Eligibility (visa sponsorship) is decided separately by the Eligibility Gate above, never here.
+- Remote, workable from India (IST): PASS. Note any required overlap with UK/EU or US hours.
+- Relocation outside India, the UK and Europe: FLAG (discuss with user)
 - Frequent international travel: FLAG (discuss with user)
 
 ### 5. Career Alignment & Motivation (0-100)
@@ -107,19 +111,25 @@ Does this role advance career goals and contain tasks that energize?
 | 0-39 | Dead end or backwards step |
 
 **Career goals:**
-- [YOUR_CAREER_GOAL_1]
-- [YOUR_CAREER_GOAL_2]
-- [YOUR_CAREER_GOAL_3]
+- Land a first full-time or contract role in cyber security. Target directions in priority order: (1) forensic / incident response / SOC, (2) AI red-team and security evaluation, (3) detection engineering, (4) cyber risk / GRC.
+- Build hands-on incident-response and detection experience in a real security team, and finish SC-500 and TryHackMe SOC Level 1.
+- Work in India (Jaipur, Bengaluru, Hyderabad, Pune, Delhi NCR), or relocate to the UK or Europe (Germany, Netherlands, Ireland, Luxembourg, and other countries with strong cyber markets) where an employer will sponsor a visa.
 
 **Motivation filter:** Evaluate not just whether you *can* do the tasks, but whether the tasks will *energize* you. Consider:
-- Tasks that energize: [YOUR_ENERGIZING_TASKS]
-- Tasks that drain: [YOUR_DRAINING_TASKS]
+- Tasks that energize: *[Inferred from the CVs - confirm]* investigating security events and rebuilding what happened, building security tooling, designing adversarial challenges, turning dense frameworks into clear, prioritised guidance
+- Tasks that drain: not stated yet
 - Non-task factors: leadership style, department culture, company values, degree of autonomy
 
+**No hard deal-breakers.** The candidate is starting out and open to whatever is realistic. Never reject a role for the reasons below; **flag** them so the candidate decides:
+- Rotating night / 24x7 SOC shifts
+- Unpaid, stipend-only or commission-only pay
+- Sales-heavy roles that carry a security title
+- Asking for 3+ years of full-time experience (a stretch, not a veto)
+
 **Life situation alignment:** Consider personal constraints:
-- **Security**: [YOUR_FINANCIAL_SITUATION_CONTEXT]
-- **Flexibility**: [YOUR_SCHEDULE_CONSTRAINTS]
-- **Professional development**: [YOUR_GROWTH_PRIORITIES]
+- **Security**: early career; any reasonable paid full-time role or contract is worth considering
+- **Flexibility**: available immediately; flexible hours for remote work from India; open to relocation
+- **Professional development**: favour roles with training, mentoring, certification support and exposure to live incidents
 
 ### 6. Salary Benchmark (Optional)
 

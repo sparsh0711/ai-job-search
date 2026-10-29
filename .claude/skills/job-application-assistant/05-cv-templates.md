@@ -59,7 +59,7 @@ Expected output: `Output written on main_<company>_<role>.pdf (2 pages, ...)`. A
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Sparsh Sachan - CV},
     % Keep pdfpagemode=UseNone: this block runs after moderncv's own
     % \AtEndPreamble (moderncv.cls sets pdfpagemode there), so a FullScreen
     % value here would win and open every CV in fullscreen presentation mode.
@@ -69,13 +69,14 @@ Expected output: `Output written on main_<company>_<role>.pdf (2 pages, ...)`. A
 \usepackage{import}
 
 % Personal data
-\name{[FIRST_NAME]}{[LAST_NAME]}
+\name{Sparsh}{Sachan}
 % If you have no address to list, DELETE this whole line. \address{}{}{} fails
 % with "There's no line here to end" on every moderncv version.
-\address{[YOUR_ADDRESS]}{}{}
-\phone[mobile]{[YOUR_PHONE]}
-\email{[YOUR_EMAIL]}
-\extrainfo{\href{[YOUR_LINKEDIN_URL]}{LinkedIn}, \href{[YOUR_GITHUB_URL]}{GitHub}}
+\address{India}{}{}
+\phone[mobile]{+91 95719 85593 | +44 7477 561770}
+\email{sparshsachansps@gmail.com}
+% URLs printed as text, not just link labels, so an ATS can read them.
+\extrainfo{\href{https://www.linkedin.com/in/sparsh-sachan-b7a79616b}{linkedin.com/in/sparsh-sachan-b7a79616b} | \href{https://github.com/sparsh0711}{github.com/sparsh0711}}
 
 \begin{document}
 \makecvtitle
@@ -136,12 +137,18 @@ When the role sits outside your home domain, **lead with the domain-transfer arg
 
 **Create 2-3 profile statement templates for your main role types:**
 
-<!-- SETUP: These are populated based on your background -->
-**For [YOUR_PRIMARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_1]
+<!-- SETUP: Populated from the candidate's own role-specific CVs in documents/cv/ -->
+**For forensic / incident-investigation / SOC roles** *[Source: Sparsh_Sachan_CV_PwC_Forensic.pdf]*:
+> Cyber Security MSc graduate (Merit, UWE Bristol) with a BCA and contract security-engineering experience, seeking a [ROLE] role. Hands-on in cyber incident investigation: collecting and analysing Windows security logs, correlating events, rebuilding investigation timelines and producing investigation reports, all built into SentinelOps, a SOC dashboard I designed myself. MSc research on payment fraud, phishing and ransomware risk, translating NIST CSF 2.0 and CyBOK into prioritised controls and remediation guidance. Handles and analyses data responsibly in Python, SQL, KQL and Excel, and writes clear reports for technical and non-technical readers.
 
-**For [YOUR_SECONDARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_2]
+**For offensive security / AI agent evaluation / AI red-team roles** *[Source: Sparsh_Sachan_CV_Solumn_AI_RLE_Author.pdf]*:
+> Cyber Security MSc graduate (UWE Bristol) who builds evaluation environments that test how AI agents handle security work. On a recent contract with Handshake AI, designed security tasks end to end, each packaged as a Dockerized environment with task instructions, a working reference solution and automated tests that grade agent behaviour, then revised them through a two-layer quality review. Grounds scenarios in hands-on offensive labs (Linux privilege escalation, web-application attack patterns, network attack simulation, USB HID keystroke injection) and in detection engineering from building SentinelOps. Writes code in Python and Bash and works on Linux.
+
+**For technical evaluation / documentation roles** *[Source: Sparsh_Sachan_Resume_Technical_Evaluator.pdf]*:
+> Cyber Security MSc graduate (UWE Bristol) with hands-on experience evaluating AI systems and building and documenting security tooling. Completed a contract as a Security Task Engineer, writing tasks to evaluate AI models through a two-layer review process. Designed, shipped and documented SentinelOps, a detection-engineering platform with structured incident reports and evidence-grounded summaries. Wrote an IEEE-format dissertation that distils NIST CSF 2.0 and CyBOK into a concise, prioritised guide. Sets a high bar for clarity, structure and evidence in technical communication.
+
+**For detection engineering roles:** start from the offensive-security statement, but lead with SentinelOps (Sigma-imported rules, event correlation, MITRE ATT&CK mapping) and use the detection-engineering grouping of its six categories.
+**For cyber risk / GRC roles:** start from the forensic statement, but lead with the dissertation (NIST CSF 2.0 and CyBOK into prioritised controls, ISO 27001 readiness) and keep SentinelOps to one line.
 
 Statements labeled *[Used for: <company>_<role>]* were extracted from archived application drafts by `/setup` Path A. They are **phrasing references, never fact sources**: when drafting from one, every factual claim still comes from `01-candidate-profile.md` - a past tailored draft does not vouch for its own accuracy.
 

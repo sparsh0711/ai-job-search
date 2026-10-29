@@ -12,69 +12,86 @@ The `site:` query templates in this file are the **WebSearch fallback** — for 
 
 ## Search Sites
 
-Primary (your market's job boards - scaffold one with `/add-portal`):
-- **[YOUR_JOB_BOARD]** - your market's largest general job board
-- **linkedin.com/jobs** - LinkedIn job listings (filter: [YOUR_COUNTRY] / [YOUR_CITY]); also covered by `linkedin-search` CLI
-- **[YOUR_INDUSTRY_JOB_BOARD]** - a niche/industry board for your field (optional)
-- **[YOUR_ADDITIONAL_JOB_BOARD]** - another major board for your market (optional)
+Primary (portal CLIs, run first):
+- **`linkedin-search`** - any market, any sector. Run per place: `"Bengaluru, Karnataka, India"`, `"Hyderabad, Telangana, India"`, `"Pune, Maharashtra, India"`, `"Gurugram, Haryana, India"`, `"Noida, Uttar Pradesh, India"`, `"Jaipur, Rajasthan, India"`, `"India"` (remote), `"United Kingdom"`, `"Germany"`, `"Netherlands"`, `"Ireland"`, `"Luxembourg"`, `"European Union"`. Personal use, keep volume low.
+- **`freehire-search`** - tech roles: `--country IN`, `--region uk`, `--country DE,NL,IE,LU`, `--region eu`.
+- **`arbeitnow-search`** - UK and Europe, free: `-m uk` for the UK; the EU feed with `--site de,nl,fr,ch`. Add `--visa` to keep only sponsoring employers, which this candidate needs outside India.
 
-Secondary (company career pages via Google):
-- Direct Google searches with `site:` filters for known target companies
+Secondary (WebSearch `site:` fallback - boards without a CLI):
+- **India:** naukri.com, foundit.in, in.indeed.com
+- **UK:** reed.co.uk, totaljobs.com, cv-library.co.uk, uk.indeed.com
+- **Europe:** stepstone.de (Germany), irishjobs.ie (Ireland), jobs.lu (Luxembourg)
+- **Company career pages:** PwC, Deloitte, EY, KPMG (forensic, cyber incident response, cyber risk) in India and the UK
+
+**Query language:** English only. Indian, UK and most European cyber postings use English titles. A German query would mostly surface roles needing more German than the candidate's basic level, and Hindi titles are not used in postings.
 
 ## Query Categories
 
-Queries are grouped by priority. Write **each category in every language from your Languages table** (see Language scope above). Combine each query with your location terms (e.g. your city, region, or metro area) where the site supports it.
+Queries are grouped by priority. Combine each query with the location terms from the Location Filter below. The candidate is an early-career MSc graduate: add "graduate", "junior", "associate" or "entry level" variants where a board supports it.
 
-**Organize by function, not job title.** The same underlying work carries different titles across companies and markets (a "Data Scientist" role at one employer may be posted as "Insights Analyst" or "Data Consultant" at another). Name each priority category after the function it covers, and list several plausible job titles as query variants within that category rather than betting an entire priority tier on one exact title string.
+**Organize by function, not job title.** The same underlying work carries different titles across companies and markets. Each category below names the function and lists several title variants.
 
-### Priority 1: [YOUR_PRIMARY_ROLE_TYPE]
+### Priority 1: Cyber incident investigation, forensics and SOC
 
-These match your strongest and most desired career direction.
+Strongest and most wanted direction (PwC-style forensic and incident response roles).
 
-```
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_2]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_KEY_SKILL]" [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_COUNTRY]
-```
-
-### Priority 2: [YOUR_DOMAIN_EXPERTISE]
-
-These match your domain expertise.
+Titles: SOC Analyst, Security Operations Analyst, Cyber Security Analyst, Incident Response Analyst, Cyber Incident Response Associate, Digital Forensics Analyst, Forensic Technology Associate, Threat Hunting Analyst, Graduate Cyber Security Analyst.
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] OR [YOUR_REGION]
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_2] [YOUR_COUNTRY]
-site:linkedin.com/jobs [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] [YOUR_COUNTRY]
+site:naukri.com "SOC Analyst" Bengaluru OR Hyderabad OR Pune
+site:naukri.com "Incident Response" analyst Gurugram OR Noida OR Jaipur
+site:linkedin.com/jobs "Digital Forensics" analyst India
+site:reed.co.uk "SOC Analyst" graduate OR junior
+site:linkedin.com/jobs "Incident Response Analyst" "United Kingdom" OR Ireland
+site:pwc.in OR site:pwc.co.uk forensic technology associate cyber
 ```
 
-### Priority 3: [YOUR_ADJACENT_ROLE_TYPE]
+### Priority 2: AI red teaming and security evaluation
 
-Adjacent roles you could pivot into.
+The candidate's most direct paid experience (Handshake AI contract). Often remote contracts, so workable from India without sponsorship.
 
-```
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_1]" [YOUR_KEY_SKILL] [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_2]" [YOUR_KEY_SKILL] [YOUR_CITY]
-```
-
-### Priority 4: Broader Technical / Consulting
-
-Wider net for general technical roles.
+Titles: AI Red Teamer, AI Red Team Specialist, AI Security Researcher, Red Team Contractor (AI), AI Safety Evaluator, LLM Security Engineer, Security Task Author, Cybersecurity AI Trainer.
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_KEY_SKILL] developer [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_KEY_SKILL] developer" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "technical consultant" [YOUR_DOMAIN] [YOUR_CITY]
+site:linkedin.com/jobs "AI red team" remote
+site:linkedin.com/jobs "red teaming" "AI" security contractor
+"AI security" OR "LLM security" evaluator remote contract cybersecurity
+site:linkedin.com/jobs "AI safety" evaluator security India OR remote
+```
+
+### Priority 3: Detection engineering and security engineering
+
+SentinelOps maps directly onto this work.
+
+Titles: Detection Engineer, Junior Security Engineer, SIEM Engineer, Threat Detection Analyst, Security Monitoring Engineer, Microsoft Sentinel Engineer.
+
+```
+site:linkedin.com/jobs "Detection Engineer" India OR "United Kingdom" OR Netherlands
+site:naukri.com "SIEM" engineer Sentinel OR KQL Bengaluru OR Hyderabad OR Pune
+site:stepstone.de "Detection Engineer" OR "SOC Engineer" English
+site:irishjobs.ie "Security Engineer" graduate OR junior
+```
+
+### Priority 4: Cyber risk, GRC and advisory
+
+The MSc dissertation (NIST CSF 2.0, CyBOK, controls) is the anchor.
+
+Titles: Cyber Risk Analyst, GRC Analyst, Information Security Analyst, Cyber Security Consultant (Graduate), Technology Risk Associate, ISO 27001 Analyst.
+
+```
+site:linkedin.com/jobs "GRC Analyst" OR "Cyber Risk Analyst" India
+site:naukri.com "ISO 27001" analyst Gurugram OR Bengaluru OR Pune
+site:linkedin.com/jobs "Cyber Risk" graduate OR associate "United Kingdom"
+site:jobs.lu "cyber security" OR "information security" analyst
 ```
 
 ## Location Filter
 
-When evaluating results, verify the job location is within reasonable commute distance from your home. Define acceptable areas:
-- [YOUR_CITY] and surrounding areas
-- [ACCEPTABLE_AREA_1]
-- [ACCEPTABLE_AREA_2]
-- [BORDERLINE_AREA] (borderline - ~X min by transit)
-- [TOO_FAR_AREA] (too far)
+The candidate lives in India and is **open to relocation**, so this is a preference order, not a commute radius. Location alone never excludes a role here; work rights are judged by `04-job-evaluation.md`'s Eligibility Gate.
+- **Ideal:** Bengaluru, Hyderabad, Pune, Delhi NCR (Gurugram, Noida, New Delhi), Jaipur; remote roles workable from India (IST)
+- **Acceptable:** any other Indian city (open to relocation across India)
+- **Acceptable with visa sponsorship:** United Kingdom; Germany, Netherlands, Ireland, Luxembourg; other European countries with strong cyber markets. These need employer sponsorship: prefer postings that say so, and use `arbeitnow-search --visa`.
+- **Flag:** roles outside India, the UK and Europe; any role requiring citizenship or security clearance (usually ineligible)
 
 ## Language Filter
 

@@ -39,6 +39,70 @@ Keep answers to 1-2 minutes. Be specific. End with what you learned or would do 
 
 <!-- Add more STAR examples as needed. Aim for 4-6 covering different competencies. -->
 
+## STAR Candidates (Complete Manually)
+
+<!-- Added by /setup Path A from the CVs in documents/cv/. Fill in the S/T/A/R lines in your own words before using them. Never name the client project behind the Handshake AI contract. -->
+
+### Driving AI agent pass rates to 0% while keeping every task solvable
+**Source:** CV - Security Task Engineer, Handshake AI
+**What happened:** Analysed how frontier coding agents failed on security challenges and tuned task parameters until pass rates hit 0% on most tasks (≤10% on all), with each task still solvable by its documented reference.
+**Why it matters:** problem solving, adversarial thinking, quality bar, "tell me about a hard technical problem"
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
+### Building SentinelOps alone, from v1.0 to v2.0
+**Source:** CV - SentinelOps (solo project)
+**What happened:** Designed, built and shipped a local-first Windows log analyser and detection platform with correlation, MITRE ATT&CK mapping, IOC matching and exportable reports.
+**Why it matters:** initiative, self-directed delivery, detection engineering depth, "a project you're proud of"
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
+### Turning NIST CSF 2.0 and CyBOK into a guide for UK retail microbusinesses
+**Source:** CV - MSc dissertation, UWE Bristol
+**What happened:** Combined survey data and research on payment fraud, phishing and ransomware into a threat model, prioritised controls, a checklist, incident-response prompts and staff-awareness messages.
+**Why it matters:** explaining technical risk to non-technical people, research, prioritisation, GRC and advisory roles
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
+### Revising work through a two-layer review (R1 and R2)
+**Source:** CV - Security Task Engineer, Handshake AI
+**What happened:** Revised each task package against two review layers, to detailed guidelines and per-task time limits, and checked every task's instructions against what its verifier tested.
+**Why it matters:** handling feedback, attention to detail, working to standards and deadlines
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
+### Linux privilege-escalation assessments with documented mitigations
+**Source:** CV - Offensive Security Assessments and Labs
+**What happened:** Assessed PATH hijacking, cron-job abuse, SUID binaries and sudo misconfigurations with LinPEAS and GTFOBins, mapped findings to MITRE ATT&CK and wrote up mitigations.
+**Why it matters:** technical depth, attacker mindset, turning findings into remediation
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
+### Finding reconnaissance in Akamai WAF traffic
+**Source:** CV - Offensive Security Assessments and Labs
+**What happened:** Reviewed Akamai WAF traffic for reconnaissance and suspicious HTTP requests, using the OWASP Top 10 to improve detection accuracy.
+**Why it matters:** log analysis, detection tuning, web security
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
 ## Common Tough Questions
 
 ### "Why did you leave [previous company]?"

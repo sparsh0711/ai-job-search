@@ -1,10 +1,9 @@
-# Job Application Assistant for [YOUR_NAME]
+# Job Application Assistant for Sparsh Sachan
 
-<!-- SETUP: This file is populated by running /setup -->
-<!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
+<!-- Populated by /setup (Path A, documents/cv/) on 2026-10-29. Full detail: .claude/skills/job-application-assistant/01-candidate-profile.md -->
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
+This repo is a job application workspace. Claude acts as a career advisor and application assistant for Sparsh Sachan, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
@@ -16,76 +15,78 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 <!-- This section is auto-populated by /setup. You can also fill it in manually. -->
 
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
+- **Name:** Sparsh Sachan
+- **Location:** India (IST). Open to relocating within India (Jaipur, Bengaluru, Hyderabad, Pune, Delhi NCR) and to the UK or Europe (Germany, Netherlands, Ireland, Luxembourg and other strong cyber markets). Remote work from India also fits.
+- **Work rights:** Indian citizen. Needs visa sponsorship for any UK or EU role (see the Eligibility Gate in 04-job-evaluation.md).
+- **Contact:** +91 95719 85593 | +44 7477 561770 | sparshsachansps@gmail.com | linkedin.com/in/sparsh-sachan-b7a79616b | github.com/sparsh0711
 - **Languages:**
   | Language | Level |
   |----------|-------|
-  | [LANGUAGE] | [LEVEL] |
+  | English | Fluent |
+  | Hindi | Native |
+  | German | Basic |
   <!-- Every language you work in professionally, with your level (CEFR, "native," "professional
   working proficiency," whatever your CV/LinkedIn use - no need to force it into one scale). An
   undeclared language is a hard deal-breaker if a posting requires it; a declared language at a
   lower level than a posting wants is flagged for your own judgment, not auto-rejected. See
   04-job-evaluation.md's Language Gate. -->
-- **CV language:** [YOUR_CV_LANGUAGE] <!-- English unless your market expects otherwise; /setup asks -->
+- **CV language:** English
 
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **Status:** Available immediately. MSc Cyber Security graduate (Feb 2026). Most recent work: independent remote contract with Handshake AI (Jun 2026 - Sep 2026). Early career: open to graduate, associate, junior and contract roles.
+- **LinkedIn headline:** not captured (no LinkedIn export yet). CV headlines in use: "Cyber Security Graduate | Cyber Incident Investigation and Digital Evidence Analysis | Risk and Controls"; "Security Engineer | Offensive Security and AI Agent Evaluation | Python, Bash, Linux"; "Security Engineer | Technical Evaluation and Documentation | Detection Engineering | AI Red-Team Contributor".
 
 ### Education
-<!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **MSc in Cyber Security (Merit)** (graduated Feb 2026) - University of the West of England (UWE Bristol), UK
+  - Dissertation (IEEE format): "Enhancing Cyber Resilience for UK Retail Microbusinesses: A NIST CSF 2.0 and CyBOK-Aligned Implementation Guide"
+  - Topics: Incident Response, Threat Modelling, Security Monitoring, Computer Network Security, Web Application Security, Ethical Hacking, IoT Systems Security
+- **Bachelor of Computer Applications (BCA)** (2018-2021) - Lovely Professional University, India
+  - Final-year project: Secure Passenger Baggage Management System (RFID/QR validation, backend security controls)
 
 ### Professional Experience
-<!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+- **Security Task Engineer / AI Red-Team Contributor** (Jun 2026 - Sep 2026) - **Handshake AI** (independent contract, remote)
+  - Designed binary-exploitation and cryptanalysis evaluation tasks for frontier AI coding agents, each a Dockerized environment with instructions, a reference exploit and an automated verifier
+  - Built vulnerable C services and hardened setuid binaries; wrote reference exploits in Python/NumPy (CPA key recovery, LLL / Hidden Number Problem lattice attacks)
+  - Brought agent pass rates to 0% on most tasks (≤10% on all) while every task stayed solvable; passed a two-layer (R1/R2) review with pytest verifiers, static analysis and pass@k gates
+  - **Never name the client project** behind this contract: "Handshake AI" only.
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** security event investigation, Windows EVTX/Sysmon log analysis, detection engineering (Sigma, correlation, MITRE ATT&CK, IOC matching), AI agent evaluation and red-team task design, Linux privilege escalation, Python, Bash, PowerShell
+- **Secondary:** binary exploitation and cryptanalysis, Microsoft Sentinel / KQL, SQL, OWASP Top 10 and WAF traffic analysis, C, JavaScript, Docker, Excel, Power BI (working knowledge)
+- **Domain:** incident response, threat hunting, NIST CSF 2.0, CyBOK, ISO 27001 readiness, STRIDE, risk assessment and control mapping, payment fraud / phishing / ransomware risk (MSc research), technical report writing
+- **Software:** Microsoft Sentinel, LinPEAS, GTFOBins, Wireshark, Netcat, Akamai WAF, SQLite, Git, pytest, Raspberry Pi Pico; Windows, Linux
 
 ### Certifications
-<!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
+- **Microsoft SC-500 (Cloud and AI Security Engineer Associate)** - in progress
+- **TryHackMe SOC Level 1** - in progress
+- **Forage virtual experience programmes** - Deloitte Cyber (June 2026), Mastercard Cybersecurity (May 2024)
+
+### Projects
+- **SentinelOps** (solo, github.com/sparsh0711/SentinelOps): local-first Windows log analyser and detection platform (Python, JavaScript, PowerShell, SQLite); 6 attack categories (two groupings, one per document - see 01-candidate-profile.md), timelines, MITRE ATT&CK heatmap, IOC matching across 5 entity types, HTML/PDF reports, v1.0 to v2.0
+- **Offensive security labs:** Linux privilege escalation (LinPEAS, GTFOBins), Wireshark/Netcat attack simulation, Akamai WAF reconnaissance review, Raspberry Pi Pico HID proof of concept
 
 ### Publications
-<!-- List peer-reviewed publications, if any -->
-- [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
+- None (MSc dissertation unpublished).
 
 ### Awards
-<!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+- None listed.
 
 ### Behavioral Profile
-<!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
-- **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+- Not assessed yet: no formal assessment, LinkedIn "About" or reference letters on file, so `02-behavioral-profile.md` is still a template. Do not claim behavioral traits beyond what the CVs show.
+- **Strengths (inferred from the CVs):** evidence-driven analysis, structured technical writing, self-directed project delivery
+- **Growth areas:** first full-time role; enterprise-scale SOC and cloud experience
+- **Thrives in:** not stated yet
 
 ### What Excites You
-<!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+- *(Inferred from the CVs - confirm)* investigating incidents and reconstructing what happened; building security tooling; designing adversarial challenges; turning dense frameworks into clear guidance
 
 ### Target Sectors
-<!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+- Big Four and consulting (forensic, incident response, cyber risk): e.g. PwC Forensic Services, Deloitte, EY, KPMG - India and UK
+- SOC / MSSP and security vendors (SOC analyst, detection engineering)
+- AI companies and AI evaluation platforms (AI red teaming, security task authoring, often remote contracts): e.g. Handshake AI, Solumn AI
+- Financial services and fintech (fraud and cyber risk, linked to the MSc research)
 
 ### Deal-breakers
-<!-- Hard constraints on job search. Language requirements are handled separately and
-automatically from your Languages table above - don't duplicate them here. -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+- None hard: early career, open to whatever is realistic. **Flag, never reject:** rotating night / 24x7 shifts, unpaid or commission-only pay, sales-heavy roles, roles asking for 3+ years of experience.
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)
@@ -101,6 +102,7 @@ automatically from your Languages table above - don't duplicate them here. -->
 5. Prepare interview talking points based on the role requirements and your strengths
 
 **Important:** When mentioning agentic coding or AI tooling in CVs/cover letters, explicitly reference **Claude Code** by name.
+This applies to tools the candidate used. The Handshake AI contract tested unnamed frontier AI coding agents: never name a specific agent, model or vendor for that work.
 
 ## Verification Checklist
 After creating or updating a CV or cover letter, re-read the generated file and verify **all** of the following before presenting to the user. Report the results as a pass/fail checklist.

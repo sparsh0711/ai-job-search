@@ -1,10 +1,14 @@
-%% Example CV - [YOUR_NAME]
+%% Master CV - Sparsh Sachan
 %% Comprehensive overview of all competencies, experience, and achievements.
 %% Use as a master reference when tailoring role-specific CVs.
 %%
-%% SETUP: Run /setup to populate this with your actual information.
+%% Populated by /setup from documents/cv/ (2026-10-29).
 %% Compile with: lualatex main_example.tex
 %% (pdflatex often fails on modern MiKTeX with fontawesome5 font-expansion errors.)
+%%
+%% Rules: never name the client project behind the Handshake AI contract;
+%% use one SentinelOps category grouping per CV; keep "in progress" on
+%% SC-500 and TryHackMe SOC Level 1.
 
 \documentclass[11pt,a4paper,sans]{moderncv}
 \moderncvstyle{banking}
@@ -40,7 +44,7 @@
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Sparsh Sachan - CV},
     % Keep pdfpagemode=UseNone: this block runs after moderncv's own
     % \AtEndPreamble (moderncv.cls sets pdfpagemode there), so a FullScreen
     % value here would win and open every CV in fullscreen presentation mode.
@@ -48,15 +52,17 @@
 }}
 \usepackage[scale=0.80]{geometry}
 \usepackage{import}
+\usepackage{needspace}
 
 % personal data
-\name{[First]}{[Last]}
+\name{Sparsh}{Sachan}
 % If you have no address to list, DELETE this whole line. \address{}{}{} fails
 % with "There's no line here to end" on every moderncv version.
-\address{[Your Address, City, Country]}{}{}
-\phone[mobile]{[+XX XXXXXXXXXX]}
-\email{[your.email@example.com]}
-\extrainfo{\href{[https://linkedin.com/in/your-profile]}{LinkedIn}, \href{[https://github.com/your-username]}{GitHub}}
+\address{India}{}{}
+\phone[mobile]{+91 95719 85593 | +44 7477 561770}
+\email{sparshsachansps@gmail.com}
+% URLs printed as text, not just link labels, so an ATS can read them.
+\extrainfo{\href{https://www.linkedin.com/in/sparsh-sachan-b7a79616b}{linkedin.com/in/sparsh-sachan-b7a79616b} | \href{https://github.com/sparsh0711}{github.com/sparsh0711}}
 
 \begin{document}
 
@@ -67,7 +73,7 @@
 % ============================================================
 
 \vspace{6pt}
-\small{[Write a 3-5 line profile statement tailored to the role you're applying for. Focus on what makes you uniquely qualified. Example: "Data scientist with a PhD in [field] and X years of industry experience. Combines deep domain expertise in [domain] with strong applied machine learning and Python development skills. Experienced in developing end-to-end ML pipelines, from data ingestion to stakeholder-facing dashboards."]}
+\small{Cyber Security MSc graduate (Merit, UWE Bristol) with contract experience designing security evaluation tasks for frontier AI coding agents at Handshake AI. Hands-on in cyber incident investigation and detection engineering: built SentinelOps, a local-first Windows log analyser that correlates events, rebuilds investigation timelines, maps findings to MITRE ATT\&CK and produces investigation reports. MSc research translated NIST CSF 2.0 and CyBOK into prioritised controls for UK retail microbusinesses. Works in Python, Bash, PowerShell, SQL and KQL, and writes clear reports for technical and non-technical readers.}
 
 % ============================================================
 %     CORE COMPETENCIES
@@ -77,15 +83,15 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item \textbf{[Skill Category 1]}: [Specific skills, frameworks, tools. Be concrete.]
+\item \textbf{Investigation and incident response}: security event investigation, incident response lifecycle, evidence collection, investigation timelines, Windows EVTX and Sysmon log analysis, IOC matching, threat hunting.
 
-\item \textbf{[Skill Category 2]}: [Specific skills, frameworks, tools.]
+\item \textbf{Detection engineering}: custom and Sigma rules, event correlation into incidents, risk scoring, MITRE ATT\&CK mapping, Microsoft Sentinel and KQL.
 
-\item \textbf{[Skill Category 3]}: [Specific skills, frameworks, tools.]
+\item \textbf{Offensive security and AI red teaming}: Linux privilege escalation, binary exploitation, cryptanalysis (CPA, lattice / HNP attacks), OWASP Top 10, network attack simulation; AI evaluation task and verifier design.
 
-\item \textbf{[Skill Category 4]}: [Domain expertise, methods, approaches.]
+\item \textbf{Risk, controls and compliance}: NIST CSF 2.0, CyBOK, ISO 27001 readiness, STRIDE threat modelling, risk assessment and prioritisation, gap analysis, control mapping, audit-support documentation.
 
-\item \textbf{[Skill Category 5]}: [Tools, platforms, software.]
+\item \textbf{Programming and platforms}: Python (NumPy, pytest), Bash, PowerShell, SQL, KQL, C, JavaScript, SQLite, Docker, Git; Windows, Linux; Wireshark, Netcat, LinPEAS, GTFOBins, Excel, Power BI (working knowledge).
 
 \end{itemize}
 
@@ -97,32 +103,41 @@
 \vspace{3pt}
 \begin{itemize}
 
-% --- Most Recent Role ---
-\item{\cventry{[YYYY-Present]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\item{\cventry{Jun 2026 - Sep 2026}{Security Task Engineer / AI Red-Team Contributor}{Handshake AI}{Remote, independent contract}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1 - be specific, use numbers where possible]}
-    \item {[Achievement or responsibility 2]}
-    \item {[Achievement or responsibility 3]}
-    \item {[Achievement or responsibility 4]}
+    \item {Designed original binary-exploitation and cryptanalysis challenges to test frontier AI coding agents, each packaged as a Dockerized environment with task instructions, a reference exploit and an automated verifier.}
+    \item {Built vulnerable C services and hardened setuid binaries with privilege separation, root-only per-run secrets and decoy outputs, so challenges could only be solved by real analysis.}
+    \item {Wrote reference exploits in Python and NumPy, including correlation power analysis (CPA) key recovery and lattice-based (LLL / Hidden Number Problem) attacks on cryptographic random number generators.}
+    \item {Reviewed agent trajectories and tuned task parameters, bringing agent pass rates to 0\% on most tasks ($\leq$10\% on all) while every task stayed solvable by its documented reference.}
+    \item {Passed a strict multi-stage quality process: digest-pinned Docker images, pytest verifiers, static analysis, similarity detection, oracle validation, pass@k difficulty gates and a two-layer (R1/R2) review.}
+    \item {Checked that each task's instructions matched what its verifier tested, so outcomes reflected real capability gaps and could be reproduced.}
+\end{itemize}}}
+
+\end{itemize}
+
+% ============================================================
+%     PROJECTS
+% ============================================================
+
+\section{Projects}
+\vspace{3pt}
+\begin{itemize}
+
+\item{\cventry{2026}{Windows Security Log Analyser and Detection Platform (solo)}{SentinelOps}{\href{https://github.com/sparsh0711/SentinelOps}{github.com/sparsh0711/SentinelOps}}{}{\vspace{1pt}
+\begin{itemize}
+    \item {Local-first platform in Python, JavaScript, PowerShell and SQLite that collects and parses Windows Security, System, Application, PowerShell, Defender and Sysmon logs, normalising 6 log formats (EVTX, JSON, JSONL, CSV, LOG, TXT); logs never leave the machine (service bound to 127.0.0.1).}
+    \item {Custom and Sigma-imported detections across 6 attack categories (brute force and password spraying, suspicious PowerShell, privilege-escalation indicators, suspicious IP activity, multi-stage attack chains, failed logins).}
+    \item {Event correlation into incidents, timelines, risk scoring, MITRE ATT\&CK mapping and heatmap, IOC matching across 5 entity types, AI incident summaries and HTML/PDF reports; releases v1.0 to v2.0.}
 \end{itemize}}}
 
 \vspace{3pt}
 
-% --- Previous Role ---
-\item{\cventry{[YYYY-YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\needspace{5\baselineskip}
+\item{\cventry{}{Controlled lab environment}{Offensive Security Assessments and Labs}{}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1]}
-    \item {[Achievement or responsibility 2]}
-    \item {[Achievement or responsibility 3]}
-\end{itemize}}}
-
-\vspace{3pt}
-
-% --- Earlier Role ---
-\item{\cventry{[YYYY-YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
-\begin{itemize}
-    \item {[Achievement or responsibility 1]}
-    \item {[Achievement or responsibility 2]}
+    \item {Linux privilege escalation: PATH hijacking, cron-job abuse, SUID binaries and sudo misconfigurations with LinPEAS and GTFOBins; findings mapped to MITRE ATT\&CK with documented mitigations.}
+    \item {Network attack simulation with Wireshark and Netcat; Akamai WAF traffic review for reconnaissance and suspicious HTTP requests using the OWASP Top 10.}
+    \item {USB HID keystroke-injection proof of concept on a Raspberry Pi Pico, with documented defensive controls.}
 \end{itemize}}}
 
 \end{itemize}
@@ -135,16 +150,29 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item{\cventry{[YYYY-YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-Thesis: ``[Thesis Title].'' [Brief description of research focus.]
+\needspace{5\baselineskip}
+\item{\cventry{Feb 2026}{MSc Cyber Security (Merit)}{University of the West of England (UWE Bristol)}{Bristol, UK}{}{\vspace{1pt}
+Dissertation (IEEE format): ``Enhancing Cyber Resilience for UK Retail Microbusinesses: A NIST CSF 2.0 and CyBOK-Aligned Implementation Guide.'' Combined survey data and research on payment fraud, phishing and ransomware into a threat model, prioritised controls, a sector checklist, incident-response prompts and staff-awareness messages. Coursework: Incident Response, Threat Modelling, Security Monitoring, Computer Network Security, Web Application Security, Ethical Hacking, IoT Systems Security.
 }}
 
 \vspace{3pt}
 
-\item{\cventry{[YYYY-YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-[Brief description or key topics.]
+\item{\cventry{2018-2021}{Bachelor of Computer Applications (BCA)}{Lovely Professional University}{India}{}{\vspace{1pt}
+Final-year project: Secure Passenger Baggage Management System using RFID/QR validation and backend security controls.
 }}
 
+\end{itemize}
+
+% ============================================================
+%     CERTIFICATIONS AND TRAINING
+% ============================================================
+
+\section{Certifications and Training}
+\vspace{1pt}
+\begin{itemize}
+\item {Microsoft SC-500 (Cloud and AI Security Engineer Associate), in progress.}
+\item {TryHackMe SOC Level 1, in progress.}
+\item {Forage virtual experience programmes: Deloitte Cyber (June 2026), Mastercard Cybersecurity (May 2024).}
 \end{itemize}
 
 % ============================================================
@@ -154,27 +182,7 @@ Thesis: ``[Thesis Title].'' [Brief description of research focus.]
 \section{Languages}
 \vspace{1pt}
 \begin{itemize}
-\item {[Language 1] (native), [Language 2] (fluent), [Language 3] (intermediate).}
-\end{itemize}
-
-% ============================================================
-%     PUBLICATIONS (optional)
-% ============================================================
-
-\section{Publications}
-\vspace{1pt}
-\begin{itemize}
-\item {[Author(s)] ([Year]). [Title]. [Journal/Conference]. \href{[DOI_URL]}{DOI link}}
-\end{itemize}
-
-% ============================================================
-%     HONORS AND AWARDS (optional)
-% ============================================================
-
-\section{Honors and Awards}
-\vspace{1pt}
-\begin{itemize}
-\item{\textbf{[Award Name]} -- [Event/Organization] ([Year]).}
+\item {English (fluent), Hindi (native), German (basic).}
 \end{itemize}
 
 % ============================================================
