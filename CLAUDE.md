@@ -46,7 +46,7 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 - **Security Task Engineer / AI Red-Team Contributor** (Jun 2026 - Sep 2026) - **Handshake AI** (independent contract, remote)
   - Designed binary-exploitation and cryptanalysis evaluation tasks for frontier AI coding agents, each a Dockerized environment with instructions, a reference exploit and an automated verifier
   - Built vulnerable C services and hardened setuid binaries; wrote reference exploits in Python/NumPy (CPA key recovery, LLL / Hidden Number Problem lattice attacks)
-  - Brought agent pass rates to 0% on most tasks (≤10% on all) while every task stayed solvable; passed a two-layer (R1/R2) review with pytest verifiers, static analysis and pass@k gates
+  - Brought agent pass rates to 0% on most tasks (≤10% on all) while every task stayed solvable; worked through a two-layer (R1/R2) review, pytest verifiers, static analysis and pass@k gates
   - **Never name the client project** behind this contract: "Handshake AI" only.
 
 ### Technical Skills
@@ -86,7 +86,7 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 - Financial services and fintech (fraud and cyber risk, linked to the MSc research)
 
 ### Deal-breakers
-- None hard: early career, open to whatever is realistic. **Flag, never reject:** rotating night / 24x7 shifts, unpaid or commission-only pay, sales-heavy roles, roles asking for 3+ years of experience.
+- None hard: early career, open to whatever is realistic. Can work rotating shifts, including nights, weekends and public holidays (confirmed 2026-10-29). **Flag, never reject:** unpaid or commission-only pay, sales-heavy roles, roles asking for 3+ years of experience.
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)

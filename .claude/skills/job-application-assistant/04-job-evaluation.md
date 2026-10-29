@@ -120,8 +120,7 @@ Does this role advance career goals and contain tasks that energize?
 - Tasks that drain: not stated yet
 - Non-task factors: leadership style, department culture, company values, degree of autonomy
 
-**No hard deal-breakers.** The candidate is starting out and open to whatever is realistic. Never reject a role for the reasons below; **flag** them so the candidate decides:
-- Rotating night / 24x7 SOC shifts
+**No hard deal-breakers.** The candidate is starting out and open to whatever is realistic. Rotating night / 24x7 SOC shifts are fine: the candidate confirmed on 2026-10-29 that they can work them, so note shifts in the evaluation but do not treat them as a concern. Never reject a role for the reasons below; **flag** them so the candidate decides:
 - Unpaid, stipend-only or commission-only pay
 - Sales-heavy roles that carry a security title
 - Asking for 3+ years of full-time experience (a stretch, not a veto)

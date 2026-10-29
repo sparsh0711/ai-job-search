@@ -17,6 +17,7 @@ framework_version: 1.1.1
 - **Status:** Available immediately. Most recent work: independent remote contract with Handshake AI (Jun 2026 - Sep 2026).
 - **Citizenship / work rights:** Indian citizen. Needs visa sponsorship for UK and EU roles.
 - **Constraints:** Open to relocation across India, and to the UK or Europe for the right role. Also open to remote contracts worked from India (IST, flexible hours).
+- **Shift work:** Can work rotating shifts, including nights, weekends and public holidays (confirmed by the candidate 2026-10-29). No prior shift or 24/7 work experience.
 
 ### Rules for every CV and letter
 - **Never name the client project** behind the Handshake AI contract. Write "Handshake AI" only.
@@ -60,7 +61,7 @@ Independent contract, remote
     - *Investigation / forensic framing:* failed authentication, brute force, password spraying, suspicious PowerShell, privilege activity, suspicious IP activity.
     - *Detection-engineering / offensive framing:* brute force and password spraying, suspicious PowerShell, privilege-escalation indicators, suspicious IP activity, multi-stage attack chains, failed logins.
   - Event correlation into incidents and multi-stage attack behaviour; rebuilt investigation timelines; risk scoring; MITRE ATT&CK mapping and heatmap; IOC matching across 5 entity types; evidence-grounded AI incident summaries.
-  - Exportable HTML/PDF investigation reports; SQLite analysis history and collection checkpoints so each analysis can be traced and repeated.
+  - Exportable HTML/PDF investigation reports; SQLite analysis history and collection checkpoints so each analysis can be traced and repeated. Evidence collection, event timelines and incident documentation ready for handoff (wording from the PwC Forensic CV).
   - Planned and shipped iterative releases from v1.0 to v2.0, adding live event collection.
 - **Offensive Security Assessments and Labs** (controlled environment):
   - Linux privilege escalation: assessed PATH hijacking, cron-job abuse, SUID binaries and sudo misconfigurations using LinPEAS and GTFOBins; mapped findings to MITRE ATT&CK and documented mitigations.
